@@ -7,8 +7,8 @@ FILE
     /Users/sroche/AeroFS/Python/Projects/apperian/apperian/apperian.py
 
 CLASSES
-    Ease
-    Publish
+   Ease
+   Publish
     
 >     class Ease
 >      |  Methods defined here:
