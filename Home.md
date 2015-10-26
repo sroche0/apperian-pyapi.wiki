@@ -10,7 +10,7 @@ CLASSES
    Ease
    Publish
     
->    class Ease
+>     class Ease
 >      |  Methods defined here:
 >      |  
 >      |  __init__(self, user, pw, region='default')
